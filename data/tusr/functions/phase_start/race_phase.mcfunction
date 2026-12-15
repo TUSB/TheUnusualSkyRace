@@ -9,8 +9,8 @@ bossbar set tusr:timer style notched_6
 bossbar set tusr:timer players
 bossbar set tusr:timer players @a
 
-# 解放
-execute in area:flying_island run fill -627 88 -680 -625 91 -680 air destroy
+# コース別処理
+function #tusr:area/race_start
 
 # タイトル
 function tusr:title/start
