@@ -12,7 +12,7 @@ bossbar set tusr:timer players
 bossbar set tusr:timer players @a
 
 # スタート封印
-execute in area:flying_island run fill -627 88 -680 -625 91 -680 gray_stained_glass
+function #tusr:area/sealed
 
 function tusr:title/trap_start
 
