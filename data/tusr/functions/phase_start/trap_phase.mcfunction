@@ -16,7 +16,7 @@ function #tusr:area/sealed
 
 function tusr:title/trap_start
 
-execute at 000007ea-0000-0001-0000-000e00000000 run tp @a ~ ~ ~ 180 0
+execute at 000007ea-0000-0001-0000-000e00000000 run tp @a ~ ~ ~
 
 data modify storage area: アドベンチャーエリア set value false
 gamemode adventure @a[tag=!Spectator]

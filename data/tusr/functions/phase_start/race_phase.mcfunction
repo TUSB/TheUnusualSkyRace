@@ -15,7 +15,7 @@ function #tusr:area/race_start
 # タイトル
 function tusr:title/start
 
-execute at 000007ea-0000-0001-0000-000e00000001 run tp @a ~ ~ ~ 180 0
+execute at 000007ea-0000-0001-0000-000e00000001 run tp @a ~ ~ ~
 execute at 000007ea-0000-0001-0000-000e00000001 run spawnpoint @a ~ ~ ~
 
 # ゴール状態リセット
