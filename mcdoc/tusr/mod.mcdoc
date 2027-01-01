@@ -4,7 +4,17 @@ dispatch minecraft:storage[tusr:] to struct {
   /// トラップアイテムの判別用
   condition?: string,
   /// プレイエリア
-  area: ("flying_island"),
+  area: (
+    "flying_island"
+  | "table_mountain_a"
+  | "table_mountain_b"
+  | "table_mountain_c"
+  | "table_mountain_d"
+  | "table_mountain_e"
+  | "table_mountain_f"
+  | "table_mountain_g"
+  | "table_mountain_h"
+  ),
   /// 一時変数
   temp: any,
 }
