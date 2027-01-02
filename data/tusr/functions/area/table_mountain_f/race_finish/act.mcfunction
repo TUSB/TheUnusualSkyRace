@@ -2,4 +2,4 @@
 
 # 次の区間へ移動
 data modify storage tusr: area set value "table_mountain_g"
-function #tusr:area/set
+function tusr:area/table_mountain_g/set/act
