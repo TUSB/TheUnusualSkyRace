@@ -14,6 +14,8 @@ dispatch minecraft:storage[tusr:] to struct {
   | "table_mountain_f"
   | "table_mountain_g"
   | "table_mountain_h"
+  | "table_mountain_i"
+  | "table_mountain_j"
   ),
   /// 一時変数
   temp: any,
