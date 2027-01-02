@@ -22,3 +22,6 @@ tag @e[tag=Mob] add Garbage
 
 scoreboard players add @a TUSR.Rank 0
 scoreboard players operation @a[scores={TUSR.Give=-1}] TUSR.Give = $World TUSR.Give
+
+# レース終了時処理
+
