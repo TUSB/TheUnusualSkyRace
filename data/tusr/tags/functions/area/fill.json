@@ -1,6 +1,16 @@
 {
   "values": [
     "tusr:area/flying_island/fill/condition",
+    "tusr:area/table_mountain_a/fill/condition",
+    "tusr:area/table_mountain_b/fill/condition",
+    "tusr:area/table_mountain_c/fill/condition",
+    "tusr:area/table_mountain_d/fill/condition",
+    "tusr:area/table_mountain_e/fill/condition",
+    "tusr:area/table_mountain_f/fill/condition",
+    "tusr:area/table_mountain_g/fill/condition",
+    "tusr:area/table_mountain_h/fill/condition",
+    "tusr:area/table_mountain_i/fill/condition",
+    "tusr:area/table_mountain_j/fill/condition",
     "tusr:temp"
   ]
 }

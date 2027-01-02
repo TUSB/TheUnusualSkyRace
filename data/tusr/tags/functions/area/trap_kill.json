@@ -1,6 +1,16 @@
 {
   "values": [
     "tusr:area/flying_island/trap_kill/condition",
+    "tusr:area/table_mountain_a/trap_kill/condition",
+    "tusr:area/table_mountain_b/trap_kill/condition",
+    "tusr:area/table_mountain_c/trap_kill/condition",
+    "tusr:area/table_mountain_d/trap_kill/condition",
+    "tusr:area/table_mountain_e/trap_kill/condition",
+    "tusr:area/table_mountain_f/trap_kill/condition",
+    "tusr:area/table_mountain_g/trap_kill/condition",
+    "tusr:area/table_mountain_h/trap_kill/condition",
+    "tusr:area/table_mountain_i/trap_kill/condition",
+    "tusr:area/table_mountain_j/trap_kill/condition",
     "tusr:temp"
   ]
 }

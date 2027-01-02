@@ -1,6 +1,16 @@
 {
   "values": [
     "tusr:area/flying_island/race_start/conition",
+    "tusr:area/table_mountain_a/race_start/conition",
+    "tusr:area/table_mountain_b/race_start/conition",
+    "tusr:area/table_mountain_c/race_start/conition",
+    "tusr:area/table_mountain_d/race_start/conition",
+    "tusr:area/table_mountain_e/race_start/conition",
+    "tusr:area/table_mountain_f/race_start/conition",
+    "tusr:area/table_mountain_g/race_start/conition",
+    "tusr:area/table_mountain_h/race_start/conition",
+    "tusr:area/table_mountain_i/race_start/conition",
+    "tusr:area/table_mountain_j/race_start/conition",
     "tusr:temp"
   ]
 }
