@@ -3,6 +3,10 @@
 # 難易度
 function main:difficulty/select/picnic
 
+# プレイエリアリセット
+function #tusr:area/reset
+
+
 # スポーンポイント
 execute at 000007ea-0000-0001-0000-000e00000000 run spawnpoint @a ~ ~ ~
 
