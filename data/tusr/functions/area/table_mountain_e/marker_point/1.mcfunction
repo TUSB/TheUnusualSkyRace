@@ -2,5 +2,5 @@
 
 execute at 000007ea-0000-0001-0000-000e00000001 run forceload remove ~ ~
 kill 000007ea-0000-0001-0000-000e00000001
-execute in area:table_mountain run forceload add -74 -2585
-execute in area:table_mountain run summon marker -74.5 31.00 -2585.5 {UUID:[I;2026,1,14,1],CustomName:'{"text":"レースフェーズ リスポーンポイント"}'}
+execute in area:table_mountain run forceload add 74 -2585
+execute in area:table_mountain run summon marker 74.5 31.00 -2585.5 {UUID:[I;2026,1,14,1],CustomName:'{"text":"レースフェーズ リスポーンポイント"}'}
